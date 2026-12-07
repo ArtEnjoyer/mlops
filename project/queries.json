@@ -1,0 +1,69 @@
+{
+  "queries": [
+    {
+      "query": "Helicopter Crashes in Colombian Drug War, Kills 20",
+      "expected_id": 0,
+      "reason": "В описании речь о гибели всех 20 колумбийских солдат при крушении вертолёта в ходе антинаркотической операции."
+    },
+    {
+      "query": "Police Use Taser on Python to Free Man",
+      "expected_id": 1,
+      "reason": "В Пенсильвании полицейский применил электрошокер к питону, который обвился вокруг руки мужчины."
+    },
+    {
+      "query": "Zidane apologizes for head butt",
+      "expected_id": 2,
+      "reason": "Зидан извинился за удар головой в адрес итальянского соперника в финале чемпионата мира."
+    },
+    {
+      "query": "Sony will delay EU debut of PlayStation 3",
+      "expected_id": 6,
+      "reason": "Sony отложила именно европейский выпуск PlayStation 3 до марта из-за сложностей с производством компонента."
+    },
+    {
+      "query": "Crooner Frankie Laine dies at 93",
+      "expected_id": 7,
+      "reason": "В описании сообщается о смерти американского певца Фрэнки Лэйна в возрасте 93 лет."
+    },
+    {
+      "query": "Drinking While Pregnant Boosts Preemie Birth Risk",
+      "expected_id": 10,
+      "reason": "Исследование связывает употребление алкоголя во время беременности с риском родов до 32 недель."
+    },
+    {
+      "query": "Senate Passes $136 Billion Corporate Tax Bill",
+      "expected_id": 12,
+      "reason": "Описание сообщает о принятии налогового законопроекта в Сенате США голосованием 69 против 17 после принятия Палатой представителей."
+    },
+    {
+      "query": "Where to see wetlands in the UK",
+      "expected_id": 15,
+      "reason": "Стивен Мосс перечисляет британские водно-болотные угодья, которые можно посетить ко Всемирному дню водно-болотных угодий."
+    },
+    {
+      "query": "Are smaller chocolate bars a good idea?",
+      "expected_id": 16,
+      "reason": "Статья о запрете производителями части увеличенных шоколадных батончиков и о сокращении порций в программе борьбы с ожирением."
+    },
+    {
+      "query": "Apple, AT&T set three price plans for iPhone",
+      "expected_id": 17,
+      "reason": "Apple и AT&T объявили именно три тарифных плана для поступающего в продажу iPhone от 59,99 доллара в месяц."
+    },
+    {
+      "query": "General Mills Cereals Going Whole Grain",
+      "expected_id": 20,
+      "reason": "General Mills переводит все свои готовые завтраки на цельное зерно."
+    },
+    {
+      "query": "Johnston County Issues Water Restrictions",
+      "expected_id": 21,
+      "reason": "Округ Джонстон попросил жителей и коммунальные службы снизить расход воды после того, как пожарные за ночь израсходовали около десятой части запаса."
+    }
+  ],
+  "challenge": {
+    "query": "Help wanted: Solving steroids",
+    "expected_id": 30,
+    "reason": "Это заголовок статьи о бейсболе. В описании обсуждается вмешательство государства в дела спорта, при этом слово steroids встречается только в заголовке."
+  }
+}

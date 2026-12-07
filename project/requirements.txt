@@ -1,0 +1,22 @@
+# CPython 3.11. The encoder, catalogue builder and client use the same environment.
+faiss-cpu==1.12.0
+numpy==2.2.6
+psutil==7.0.0
+pyarrow==20.0.0
+safetensors==0.5.3
+tokenizers==0.21.4
+
+# Transitive dependencies of FAISS and tokenizers (including Hugging Face Hub).
+certifi==2025.8.3
+charset-normalizer==3.4.3
+colorama==0.4.6 ; platform_system == "Windows"
+filelock==3.19.1
+fsspec==2025.7.0
+huggingface-hub==0.30.2
+idna==3.10
+packaging==25.0
+PyYAML==6.0.2
+requests==2.32.5
+tqdm==4.67.1
+typing-extensions==4.14.1
+urllib3==2.5.0

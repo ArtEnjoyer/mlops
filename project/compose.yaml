@@ -1,0 +1,20 @@
+services:
+  triton:
+    image: agnews-triton:0.7.0
+    build: .
+    shm_size: 128m
+    ports:
+      - "127.0.0.1:${TRITON_PORT:-8500}:8000"
+    volumes:
+      - type: bind
+        source: ${ARTIFACTS_DIR:-./artifacts}
+        target: /artifacts
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/v2/models/search/ready', timeout=2).close()"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 10s

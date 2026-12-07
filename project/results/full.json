@@ -1,0 +1,675 @@
+{
+  "catalog_size": 100000,
+  "embedding_dimension": 256,
+  "labels_sha256": "8dfb1e7cc6b032b9cd41f6548f89a5053227a400518e292f7cf0b97ab7c6dcfe",
+  "known": [
+    {
+      "id": 0,
+      "neighbor_ids": [
+        0,
+        26697,
+        76817,
+        37492,
+        76809
+      ],
+      "top1_margin": 0.02458333969116211
+    },
+    {
+      "id": 937,
+      "neighbor_ids": [
+        937,
+        40107,
+        93236,
+        13111,
+        4939
+      ],
+      "top1_margin": 0.2888795733451843
+    },
+    {
+      "id": 13337,
+      "neighbor_ids": [
+        13337,
+        89690,
+        43912,
+        24119,
+        17385
+      ],
+      "top1_margin": 0.3979235887527466
+    },
+    {
+      "id": 24019,
+      "neighbor_ids": [
+        24019,
+        99508,
+        38530,
+        12617,
+        36198
+      ],
+      "top1_margin": 0.4754042625427246
+    },
+    {
+      "id": 35503,
+      "neighbor_ids": [
+        35503,
+        38423,
+        56564,
+        64950,
+        74371
+      ],
+      "top1_margin": 0.32609403133392334
+    },
+    {
+      "id": 40081,
+      "neighbor_ids": [
+        40081,
+        22078,
+        456,
+        62017,
+        80187
+      ],
+      "top1_margin": 0.5590294599533081
+    },
+    {
+      "id": 51513,
+      "neighbor_ids": [
+        51513,
+        17331,
+        77352,
+        97954,
+        97750
+      ],
+      "top1_margin": 0.4787466526031494
+    },
+    {
+      "id": 63921,
+      "neighbor_ids": [
+        63921,
+        56059,
+        23895,
+        61261,
+        66113
+      ],
+      "top1_margin": 0.5108487010002136
+    },
+    {
+      "id": 75213,
+      "neighbor_ids": [
+        75213,
+        2625,
+        83492,
+        74281,
+        2680
+      ],
+      "top1_margin": 0.5267255902290344
+    },
+    {
+      "id": 82211,
+      "neighbor_ids": [
+        82211,
+        24062,
+        45356,
+        50094,
+        86098
+      ],
+      "top1_margin": 0.08517730236053467
+    },
+    {
+      "id": 93017,
+      "neighbor_ids": [
+        93017,
+        77720,
+        54226,
+        36587,
+        21215
+      ],
+      "top1_margin": 0.1958296298980713
+    },
+    {
+      "id": 99999,
+      "neighbor_ids": [
+        99999,
+        62366,
+        71950,
+        76633,
+        80993
+      ],
+      "top1_margin": 0.1337435245513916
+    }
+  ],
+  "recovery": {
+    "invalid_status": 400,
+    "error": "[request id: <id_unknown>] unexpected shape for input 'EMBEDDING' for model 'search'. Expected [256], got [255]. ",
+    "next_neighbor_ids": [
+      0,
+      26697,
+      76817,
+      37492,
+      76809
+    ]
+  },
+  "hits": 8,
+  "query_count": 12,
+  "hit_at_5": 0.6666666666666666,
+  "queries": [
+    {
+      "query": "Helicopter Crashes in Colombian Drug War, Kills 20",
+      "expected_id": 0,
+      "reason": "В описании речь о гибели всех 20 колумбийских солдат при крушении вертолёта в ходе антинаркотической операции.",
+      "rank": 1,
+      "neighbor_ids": [
+        0,
+        26697,
+        73502,
+        76817,
+        81144
+      ],
+      "neighbors": [
+        {
+          "id": 0,
+          "title": "Helicopter Crashes in Colombian Drug War, Kills 20",
+          "text": "BOGOTA, Colombia  - A U.S.-made helicopter on an  anti-drugs mission crashed in the Colombian jungle on Thursday,  killing all 20 Colombian soldiers aboard, the army said."
+        },
+        {
+          "id": 26697,
+          "title": "Helicopter Crashes in Colombian Drug War, Kills 20",
+          "text": "BOGOTA, Colombia  - A U.S.-made helicopter on ananti-drugs mission crashed in the Colombian jungle on Thursday,killing all 20 Colombian soldiers aboard, the army said."
+        },
+        {
+          "id": 73502,
+          "title": "Macedonia crash kills 11 soldiers",
+          "text": "A Macedonian army helicopter taking soldiers home from Bosnia crashes, killing all 11 people on board."
+        },
+        {
+          "id": 76817,
+          "title": "Heavy combat with Colombia rebels kills 14",
+          "text": "BOGOTA, Colombia  - Heavy fighting between Colombian troops and left-wing guerrillas killed 11 rebels and three soldiers in a remote jungle area in the south of the country, the armed forces said on Tuesday."
+        },
+        {
+          "id": 81144,
+          "title": "Copter shot down in Iraq; pilots rescued",
+          "text": "Insurgents shot down a U.S. military helicopter south of Baghdad, and the two pilots were rescued with minor injuries, the military said Tuesday. The OH-58D Kiowa Attack helicopter was brougt down by ground fire on Monday. After an Apache helicopter rescued the two pilots, a U.S. warplane dropped two 500-pound, laser-guided bombs on the downed craft to destroy it, the military said in a statement."
+        }
+      ]
+    },
+    {
+      "query": "Police Use Taser on Python to Free Man",
+      "expected_id": 1,
+      "reason": "В Пенсильвании полицейский применил электрошокер к питону, который обвился вокруг руки мужчины.",
+      "rank": 1,
+      "neighbor_ids": [
+        1,
+        43329,
+        31182,
+        45255,
+        2063
+      ],
+      "neighbors": [
+        {
+          "id": 1,
+          "title": "Police Use Taser on Python to Free Man",
+          "text": "UNIONTOWN, Pa. - A police officer used a Taser to subdue a python that had wrapped itself around a man's arm and would not let go."
+        },
+        {
+          "id": 43329,
+          "title": "Controls urged on 'lethal' tasers",
+          "text": "Taser stun guns used by police are potentially deadly and must be controlled, a human rights group says."
+        },
+        {
+          "id": 31182,
+          "title": "UPDATE 2-Taser says some UK police approved for stun guns",
+          "text": "The shares of stun gun maker Taser International Inc. (TASR.O: Quote , Profile , Research ) soared on Wednesday after the United Kingdom, which does not allow most police to carry guns, said it approved use of ..."
+        },
+        {
+          "id": 45255,
+          "title": "Cocaine fair cop for drugs dealer",
+          "text": "Spanish police made the simplest of 'fair cops' in arresting a young French drug dealer who offered them cocaine before realising he was dealing with the long arm of the law."
+        },
+        {
+          "id": 2063,
+          "title": "Controls urged on &#39;lethal&#39; tasers",
+          "text": "Taser stun guns used by British police are potentially deadly and must be strictly controlled, a leading human rights group has warned."
+        }
+      ]
+    },
+    {
+      "query": "Zidane apologizes for head butt",
+      "expected_id": 2,
+      "reason": "Зидан извинился за удар головой в адрес итальянского соперника в финале чемпионата мира.",
+      "rank": 1,
+      "neighbor_ids": [
+        2,
+        57284,
+        74475,
+        18653,
+        99072
+      ],
+      "neighbors": [
+        {
+          "id": 2,
+          "title": "Zidane apologizes for head butt",
+          "text": "French soccer star Zidane apologized for head-butting an Italian opponent during the World Cup final, saying Wednesday that he was provoked by insults about his mother and sister."
+        },
+        {
+          "id": 57284,
+          "title": "Sick of the Head-Butt, Blatter Calls for a Face-to-Face",
+          "text": "The president of soccer's governing body wants Zinedine Zidane and Marco Materazzi to make peace in person after the infamous World Cup head-butt."
+        },
+        {
+          "id": 74475,
+          "title": "Clandestini soccorsi a Lampedusa",
+          "text": "A bordo di un gommone 59 persone, 11 sono donne"
+        },
+        {
+          "id": 18653,
+          "title": "Domenech pleads with Zidane and Thuram to return - both say no",
+          "text": "France coach Raymond Domenech made a last-ditch plea with Zinedine Zidane and Lilian Thuram, asking them to rejoin the team for two crucial games."
+        },
+        {
+          "id": 99072,
+          "title": "Madrid, 14:24 - CALCIO, ZIDANE TORNA AL GOL IN UN'AMICHEVOLE IN THAILANDIA",
+          "text": "Zinedine Zidane &egrave; tornato a giocare e ha realizzato un gol in una partita per beneficienza di..."
+        }
+      ]
+    },
+    {
+      "query": "Sony will delay EU debut of PlayStation 3",
+      "expected_id": 6,
+      "reason": "Sony отложила именно европейский выпуск PlayStation 3 до марта из-за сложностей с производством компонента.",
+      "rank": null,
+      "neighbor_ids": [
+        64228,
+        16734,
+        8135,
+        22791,
+        73571
+      ],
+      "neighbors": [
+        {
+          "id": 64228,
+          "title": "PlayStation 3 Euro launch delayed",
+          "text": "Sony's long-awaited PlayStation 3 console will not be available in Europe until March, the company admits."
+        },
+        {
+          "id": 16734,
+          "title": "Sony PSP console hits US in March",
+          "text": "US gamers will be able to buy Sony's PlayStation Portable from 24 March, but there is no news of a Europe debut."
+        },
+        {
+          "id": 8135,
+          "title": "Sony PlayStation 3 delayed in Europe",
+          "text": "Sony's upgrade video-game console PlayStation 3 will be delayed until March in Europe, but will go on sale in November as planned in the U.S. and Japan, the executive in charge of the project said Wednesday."
+        },
+        {
+          "id": 22791,
+          "title": "Sony Delays PlayStation 3 Launch in Europe",
+          "text": "Gamers in Europe will have to wait a bit longer than expected to get their hands on the PlayStation 3, with Sony announcing that production glitches have pushed back the launch of its next-generation console until March 2007."
+        },
+        {
+          "id": 73571,
+          "title": "PlayStation 3 WonÂt Reach Europe Till Â07",
+          "text": "Sony said it would delay the European introduction of its PlayStation 3 machine because of inadequate supplies of a component."
+        }
+      ]
+    },
+    {
+      "query": "Crooner Frankie Laine dies at 93",
+      "expected_id": 7,
+      "reason": "В описании сообщается о смерти американского певца Фрэнки Лэйна в возрасте 93 лет.",
+      "rank": 1,
+      "neighbor_ids": [
+        7,
+        48370,
+        94850,
+        31152,
+        87546
+      ],
+      "neighbors": [
+        {
+          "id": 7,
+          "title": "Crooner Frankie Laine dies at 93",
+          "text": "The American singer Frankie Laine, who sang the theme to the TV show Rawhide, dies, aged 93."
+        },
+        {
+          "id": 48370,
+          "title": "Frankie Laine dead at 93",
+          "text": "Frankie Laine, the full-voiced singer who became one of the most popular entertainers of the 1950s with such hits as \"I Believe,\" \"Jezebel\" and the theme to the TV Western \"Rawhide\", died on Tuesday at 93."
+        },
+        {
+          "id": 94850,
+          "title": "Singer-actress Barbara McNair dies at 72",
+          "text": "Barbara McNair, the pioneering black singer-actress who hosted her own TV variety show and starred with Sidney Poitier in the early 1970s, has died. She was 72. McNair died Sunday in Los Angeles after a battle with throat cancer, her sister, Jacqueline Gaither, said."
+        },
+        {
+          "id": 31152,
+          "title": "Funeral for rally driver Colin McRae",
+          "text": "Nearly 200 mourners gathered Wednesday for the funeral of Scottish former world rally champion Colin McRae and his five-year-old son Johnny who died in a helicopter crash."
+        },
+        {
+          "id": 87546,
+          "title": "Clooney hurt in motorcycle crash",
+          "text": "Hollywood star George Clooney fractures a rib in a motorcycle crash in New Jersey."
+        }
+      ]
+    },
+    {
+      "query": "Drinking While Pregnant Boosts Preemie Birth Risk",
+      "expected_id": 10,
+      "reason": "Исследование связывает употребление алкоголя во время беременности с риском родов до 32 недель.",
+      "rank": null,
+      "neighbor_ids": [
+        83106,
+        69804,
+        81615,
+        75328,
+        53334
+      ],
+      "neighbors": [
+        {
+          "id": 83106,
+          "title": "Caffeine Increases Risk of Miscarriage, Study Finds",
+          "text": "Caffeine consumption by pregnant women can significantly increase the risk of miscarriage, according to new research."
+        },
+        {
+          "id": 69804,
+          "title": "Maternal Blood Test May Help Predict SIDS",
+          "text": "During pregnancy, a blood test called alpha-fetoprotein can determine a woman's risk of having a child with birth defects. Now, new research suggests that this test can also predict a deadly problem that occurs after birth -- sudden infant death syndrome (SIDS)."
+        },
+        {
+          "id": 81615,
+          "title": "Depression, Substance Abuse Linger After Pregnancy",
+          "text": "MONDAY, Aug. 16 (HealthDayNews) -- Women who binge drink, get depressed or smoke during their pregnancy boost their risk for depression and alcohol use after they give birth as well, a new study shows."
+        },
+        {
+          "id": 75328,
+          "title": "Maternal blood test could predict cot death",
+          "text": "A blood test performed on pregnant women could predict whether their baby will be at risk of sudden infant death syndrome, suggests new research."
+        },
+        {
+          "id": 53334,
+          "title": "Caffeine doubles miscarriage risk, study finds",
+          "text": "Pregnant women who drink two or more cups of coffee a day have twice the risk of having a miscarriage as those who avoid caffeine, U.S. researchers said on Monday."
+        }
+      ]
+    },
+    {
+      "query": "Senate Passes $136 Billion Corporate Tax Bill",
+      "expected_id": 12,
+      "reason": "Описание сообщает о принятии налогового законопроекта в Сенате США голосованием 69 против 17 после принятия Палатой представителей.",
+      "rank": null,
+      "neighbor_ids": [
+        82962,
+        38881,
+        35949,
+        92624,
+        38764
+      ],
+      "neighbors": [
+        {
+          "id": 82962,
+          "title": "Senate passes corporate tax bill",
+          "text": "WASHINGTON The US Senate has passed a far-reaching, 136 (b) billion dollar corporate tax package that includes a ten-point-one (b) billion dollar buyout for tobacco farmers."
+        },
+        {
+          "id": 38881,
+          "title": "Congress Passes $145 Bln Tax Cut, Ends Export Subsidy",
+          "text": "The US Congress approved a $145 billion bill providing new corporate tax breaks and a buyout for tobacco farmers as part of legislation that eliminates an export tax credit ruled illegal by the World Trade Organization."
+        },
+        {
+          "id": 35949,
+          "title": "Congress passes tax bill, ending dispute with EU",
+          "text": "WASHINGTON The US Senate gave final approval Monday to a bill that would resolve a long-running trade dispute between the United States and Europe, as well as hand out about $140 billion in corporate tax breaks."
+        },
+        {
+          "id": 92624,
+          "title": "A Senator's Outrage Delays Passage of Corporate Tax Bill",
+          "text": "The Senate cleared a path for a bill to hand out about $140 billion in corporate tax breaks, but it was blocked from a final vote by a fight over a provision aimed at helping reserve soldiers on active duty in Iraq."
+        },
+        {
+          "id": 38764,
+          "title": "$136 billion corporate tax bill OK&#39;d",
+          "text": "WASHINGTON -- The Senate passed a far-reaching, $136 billion corporate tax package today that cuts taxes for businesses ranging from film companies to bow and arrow makers while closing tax loopholes and bringing US exporters in line with international"
+        }
+      ]
+    },
+    {
+      "query": "Where to see wetlands in the UK",
+      "expected_id": 15,
+      "reason": "Стивен Мосс перечисляет британские водно-болотные угодья, которые можно посетить ко Всемирному дню водно-болотных угодий.",
+      "rank": 1,
+      "neighbor_ids": [
+        15,
+        83072,
+        51072,
+        71536,
+        79523
+      ],
+      "neighbors": [
+        {
+          "id": 15,
+          "title": "Where to see wetlands in the UK",
+          "text": "Science & environment: Ahead of World Wetlands day, Stephen Moss tells you where to see the best wetland habitats in the UK"
+        },
+        {
+          "id": 83072,
+          "title": "Danube disaster fears grow",
+          "text": "Ukraine's project to build a canal in the Danube Delta - a unique wetland area - alarms environmentalists."
+        },
+        {
+          "id": 51072,
+          "title": "Support for Saving Peatlands Is Squishy but Solidifying",
+          "text": "Piles of un-decomposed, waterlogged plant material known as peatlands cover about 3 percent of Earth's land and freshwater surface area. But scientists and conservationists are just beginning to fully understand the role of peatlands in the environment."
+        },
+        {
+          "id": 71536,
+          "title": "Entrepreneurs Fill a Niche By Keeping Ponds in Subdivisions Sparkling: Real Estate",
+          "text": "By Brad Hem, Houston Chronicle  Jun. 21--Houston is built on flat land where ponds can become algae-covered breeding grounds for mosquitoes.   Or, with the right care and some dye, they can be crystal-blue lakes with flowers, fish and eye-grabbing fountains."
+        },
+        {
+          "id": 79523,
+          "title": "Winchester named worst green city",
+          "text": "A study places Winchester at the bottom of an environmental performance league table of UK cities."
+        }
+      ]
+    },
+    {
+      "query": "Are smaller chocolate bars a good idea?",
+      "expected_id": 16,
+      "reason": "Статья о запрете производителями части увеличенных шоколадных батончиков и о сокращении порций в программе борьбы с ожирением.",
+      "rank": null,
+      "neighbor_ids": [
+        72402,
+        73713,
+        45299,
+        57537,
+        97866
+      ],
+      "neighbors": [
+        {
+          "id": 72402,
+          "title": "Your Heart May Have a Sweet Tooth",
+          "text": "According to a popular saying, there are four basic food groups: milk chocolate, dark chocolate, white chocolate and chocolate truffles."
+        },
+        {
+          "id": 73713,
+          "title": "Chocolate: good for blood vessels",
+          "text": "Greek researchers have found that eating dark chocolate seems to make the blood. Now for some news to make chocolate-lovers feel less guilty: eating dark chocolate seems to make"
+        },
+        {
+          "id": 45299,
+          "title": "King size choc bars cut to size",
+          "text": "GREAT Britain&#39;s drive to reduce obesity now includes cutting larger chocolate bars down to size, the food and drink industry said today."
+        },
+        {
+          "id": 57537,
+          "title": "Market Place: Mars Expands &#8216;Health&#8217; Line With Milk Chocolate Bars",
+          "text": "Mars Inc.Âs new versions of CocoaVia, a line of Âheart healthyÂ chocolate bars may be less healthy than the originals."
+        },
+        {
+          "id": 97866,
+          "title": "Chocolate aids blood vessels",
+          "text": "MUNICH -- Good news for chocolate lovers. Scientists have found eating dark chocolate appears to improve the function of important cells lining the wall of blood vessels for at least three hours."
+        }
+      ]
+    },
+    {
+      "query": "Apple, AT&T set three price plans for iPhone",
+      "expected_id": 17,
+      "reason": "Apple и AT&T объявили именно три тарифных плана для поступающего в продажу iPhone от 59,99 доллара в месяц.",
+      "rank": 1,
+      "neighbor_ids": [
+        17,
+        51663,
+        11794,
+        13666,
+        92431
+      ],
+      "neighbors": [
+        {
+          "id": 17,
+          "title": "Apple, AT&T set three price plans for iPhone",
+          "text": "Apple Inc. and AT&T Inc. said on Tuesday they will offer three price plans, starting at $59.99 per month, for the widely anticipated iPhone that is set to go on sale this week."
+        },
+        {
+          "id": 51663,
+          "title": "Analyst: Apple to demo new MacBook Pros at WWDC, but no iPhone",
+          "text": "(InfoWorld) - Apple will show off new MacBook Pro notebooks along with a full demonstration of the next operating system, Mac OS X 10.5 (a.k.a. Leopard), at next month's Worldwide Developers Conference (WWDC), a Wall Street analyst predicted Wednesday. PiperJaffray analyst Gene Munster rejected rumors that Apple will tout its iPhone at the conference, which opens June 14 in San Francisco. Instead, Apple will launch the new cellular phone in late June. At WWDC, Munster wrote in a note to investors, CEO Steve Jobs and crew will flesh out the remaining undisclosed features of Leopard, announce updated or new MacBook Pro models, and perhaps unveil a revamped iMac desktop lineup. \"We believe the Street would react positively to such product announcements,\" he said. Munster's forecast didn't exactly come from left field. Apple has already promised that Leopard, once scheduled for a spring release but now shooting forÂ October,Â would be feature-complete by WWDC. Developers, in fact, are to receiveÂ beta copiesÂ of the new operating system at the conference. Nor is the MacBook call a long shot. Just last week the Cupertino, Calif. computer makerÂ tweakedÂ the MacBooks by boosting hard disk capacity and bumping up processor speeds, clearing the way for an upgrade to the pricier Pro models. Analysts, pundits, and bloggers have for weeks been hyping the idea ofÂ LED-backlitÂ MacBook Pros using the new Intel Santa Rosa chip set. Although neither Apple or AT&TÂ have spilled an iPhone launch date, Munster figures it will come after WWDC. That means there's little chance sales will boost Apple's bottom line for the quarter ending June 30. However, during the next three months, Munster predicted Apple would sell approximately one million iPhones at an average price of $550 each. But because Apple plans to account for iPhone revenues over the life of each phone's contract, the company will see only $27.5 million in recognized revenues for the quarter. Munster also pegged the September quarter as the time frame for a widescreen iPod -- essentially a stripped iPhone. \"Expect Apple to launch new widescreen iPods with the iPhone's multi-touch technology at a price-point below the iPhone's $499,\" said Munster. \"Like $399.\" PiperJaffray maintained its Outperform rating for Apple shares, with a price target of $140. On Wednesday, Apple closed $112.89, down 65 cents or 0.57 percent, for the day."
+        },
+        {
+          "id": 11794,
+          "title": "Happy hour with the iPhone",
+          "text": "Blog: Apple will set the iPhone free at 6 p.m. in each time zone across the U.S., company representatives have confirmed."
+        },
+        {
+          "id": 13666,
+          "title": "iPhone users will need iTunes account",
+          "text": "(InfoWorld) - Consumers planning to buyÂ the iPhone when it goes on sale in the U.S. later this month will need to have an iTunes Store account before they can activate the device, according to information on Apple Inc.'s Web site. Apple will require customers to establish a separate account with its online media service in addition to one with AT&T Wireless Services Inc., which has signed an exclusive U.S. distribution deal for the iPhone. The move will allow Apple to create its own billing relationship with iPhone customers, rather than collecting payments for any iTunes purchases they make via the mobile operator. \"It would be naive to imagine that Apple wouldn't leverage iTunes with iPhone,\" said Emma Mohr-McClune, senior analyst for wireless services in Europe at Current Analysis Inc. Mobile handset vendors, such as Nokia Corp. and Motorola Inc., will beÂ keeping a close eye on Apple's strategy of linking content with handsets, she said. The posting on the Apple Web site informs potential customers that if they don't already have an iTunes Store account, they should set one up \"to save time later.\" An Apple spokeswoman in Europe declined to comment further. The iPhone is due to go on sale in the U.S. on June 29. The company has announced plans for a European release in the fourth quarter of the year but has yet to provide details, such as whether the European version will operate on 3G (third-generation) networks. Â"
+        },
+        {
+          "id": 92431,
+          "title": "Apple turns to Orange in France",
+          "text": "Mobile operator wins iPhone deal When is an Apple an Orange? When it's an iPhone it would seem, with the mobile operator winning the French rights to sell the Apple device.â¦"
+        }
+      ]
+    },
+    {
+      "query": "General Mills Cereals Going Whole Grain",
+      "expected_id": 20,
+      "reason": "General Mills переводит все свои готовые завтраки на цельное зерно.",
+      "rank": 2,
+      "neighbor_ids": [
+        19952,
+        20,
+        81498,
+        83137,
+        32500
+      ],
+      "neighbors": [
+        {
+          "id": 19952,
+          "title": "General Mills cereals to go whole grain",
+          "text": "Responding to a national push to make whole-grain consumption a public-health priority, General Mills Inc. announced it will make all of its Big G breakfast cereals with whole grain."
+        },
+        {
+          "id": 20,
+          "title": "General Mills Cereals Going Whole Grain",
+          "text": "General Mills Inc. GIS.N, the No. 2  U.S. cereal maker behind Kellogg Co. K.N, on Thursday said  all of its breakfast cereals were going to be made with whole  grains to promote healthy eating habits."
+        },
+        {
+          "id": 81498,
+          "title": "Going with the Grain",
+          "text": "General Mills is converting all of its breakfast cereals to whole grain, making it the latest food company to undergo a nutritional makeover amid calls by government and consumer groups for healthier eating."
+        },
+        {
+          "id": 83137,
+          "title": "Kellogg raises earnings forecast for year after third-quarter ...",
+          "text": "Cereal and snack maker Kellogg Co. increased its profit forecast for the rest of the year Monday, citing strong growth in its third-quarter sales and earnings."
+        },
+        {
+          "id": 32500,
+          "title": "Kellogg may stop marketing foods to children: reports",
+          "text": "Kellogg Co. is planning to announce that it will stop marketing some products to children unless the foods can meet its nutritional standards, according to media reports."
+        }
+      ]
+    },
+    {
+      "query": "Johnston County Issues Water Restrictions",
+      "expected_id": 21,
+      "reason": "Округ Джонстон попросил жителей и коммунальные службы снизить расход воды после того, как пожарные за ночь израсходовали около десятой части запаса.",
+      "rank": 1,
+      "neighbor_ids": [
+        21,
+        53006,
+        90188,
+        37250,
+        2558
+      ],
+      "neighbors": [
+        {
+          "id": 21,
+          "title": "Johnston County Issues Water Restrictions",
+          "text": "By Frank Norton, The News &amp; Observer, Raleigh, N.C. May 26--Johnston County is telling towns, utilities and residents to cut back on water use this weekend after a volunteer fire department used about 10 percent of the county's reserves overnight."
+        },
+        {
+          "id": 53006,
+          "title": "'We Don't Like It at All'",
+          "text": "By Jannette Pippin, The Daily News, Jacksonville, N.C.  Sep. 11--BEAUFORT -- A proposed ordinance to preserve water quality in Carteret County's Down East communities won't get the endorsement of a citizens group that has fought for greater protection against development."
+        },
+        {
+          "id": 90188,
+          "title": "Environmentalist, Utilities Oppose Year-Round Water Restrictions in South Florida",
+          "text": "By Andy Reid, South Florida Sun-Sentinel  Jun. 21--Year-round water restrictions could provide a lesson in conservation, but not the answer to solving South Florida's water woes, utility operators and environmentalists warned Wednesday."
+        },
+        {
+          "id": 37250,
+          "title": "Smoking bans to hit ships",
+          "text": "Smoking will be banned on boats and ships in British waters, the government has said in new proposals."
+        },
+        {
+          "id": 2558,
+          "title": "Council Approves Canadian Drug Plan",
+          "text": "Montgomery County (website - news) is a big step closer to shopping for prescription drugs north of the border. On a 7-2 vote, the County Council is approving a plan that would give county"
+        }
+      ]
+    }
+  ],
+  "challenge": {
+    "query": "Help wanted: Solving steroids",
+    "expected_id": 30,
+    "reason": "Это заголовок статьи о бейсболе. В описании обсуждается вмешательство государства в дела спорта, при этом слово steroids встречается только в заголовке.",
+    "rank": null,
+    "neighbor_ids": [
+      24623,
+      4540,
+      67289,
+      63374,
+      35378
+    ],
+    "neighbors": [
+      {
+        "id": 24623,
+        "title": "Bill to Limit Steroid Precursors Passes",
+        "text": "Legislation to curtail sales of steroid precursors and seek increased penalties for offenses involving anabolic steroids was approved by the House on Friday and sent to the president for his signature."
+      },
+      {
+        "id": 4540,
+        "title": "Birds, Bugs Named as Steroid Users!",
+        "text": "Baseball players may not be the only animals looking to gain an advantage by using steroids."
+      },
+      {
+        "id": 67289,
+        "title": "Baseball Players and Owners Set Tougher Policy on Steroid Use",
+        "text": "Baseball players agreed to a stricter policy for steroids and other drugs that will include more tests and tougher penalties."
+      },
+      {
+        "id": 63374,
+        "title": "Missing From Mitchell Report, Sosa Is Included in Grimsley Affidavit",
+        "text": "Recently unsealed search-warrant affidavits on two people involved with steroids in baseball identify four more baseball players who may have used the drugs."
+      },
+      {
+        "id": 35378,
+        "title": "Many young men 'abusing steroids'",
+        "text": "The use of anabolic steroids is becoming common as young men use the drugs to improve body image, experts warn."
+      }
+    ]
+  }
+}
